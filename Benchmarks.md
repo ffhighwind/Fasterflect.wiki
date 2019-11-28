@@ -5,12 +5,12 @@
 | Init ctorInvoker                    |     13 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| Direct ctor                         |      0 ms |      2 ms |
-| Reflection ctor                     |      2 ms |    253 ms |
-| Fasterflect ctor                    |      3 ms |    223 ms |
-| Fasterflect cached ctor             |      0 ms |     13 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| Direct ctor                         |      2 ms |
+| Reflection ctor                     |    259 ms |
+| Fasterflect ctor                    |    232 ms |
+| Fasterflect cached ctor             |     18 ms |
 
 
 ### Field Access
@@ -21,18 +21,18 @@
 | Init getter                         |      1 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| Direct set                          |      0 ms |      6 ms |
-| Direct get                          |      0 ms |      3 ms |
-| 'dynamic' set                       |     10 ms |     21 ms |
-| 'dynamic' get                       |      1 ms |     17 ms |
-| Reflection set                      |      1 ms |    161 ms |
-| Reflection get                      |      1 ms |    100 ms |
-| Fasterflect set                     |      3 ms |    195 ms |
-| Fasterflect get                     |      2 ms |    194 ms |
-| Fasterflect cached set              |      0 ms |     11 ms |
-| Fasterflect cached get              |      0 ms |      7 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| Direct set                          |      6 ms |
+| Direct get                          |      3 ms |
+| 'dynamic' set                       |     33 ms |
+| 'dynamic' get                       |     17 ms |
+| Reflection set                      |    174 ms |
+| Reflection get                      |     98 ms |
+| Fasterflect set                     |    200 ms |
+| Fasterflect get                     |    196 ms |
+| Fasterflect cached set              |     11 ms |
+| Fasterflect cached get              |      7 ms |
 
 
 ### Static Field Access
@@ -43,16 +43,16 @@
 | Init getter                         |      0 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| Direct set                          |      0 ms |      2 ms |
-| Direct get                          |      0 ms |      3 ms |
-| Reflection set                      |      2 ms |    211 ms |
-| Reflection get                      |      1 ms |    160 ms |
-| Fasterflect set                     |      2 ms |    198 ms |
-| Fasterflect get                     |      2 ms |    192 ms |
-| Fasterflect cached set              |      0 ms |     14 ms |
-| Fasterflect cached get              |      0 ms |     11 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| Direct set                          |      3 ms |
+| Direct get                          |      3 ms |
+| Reflection set                      |    209 ms |
+| Reflection get                      |    180 ms |
+| Fasterflect set                     |    220 ms |
+| Fasterflect get                     |    201 ms |
+| Fasterflect cached set              |     14 ms |
+| Fasterflect cached get              |     12 ms |
 
 
 ### Property Access
@@ -63,18 +63,18 @@
 | Init getter                         |      0 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| Direct set                          |      0 ms |      3 ms |
-| Direct get                          |      0 ms |      3 ms |
-| 'dynamic' set                       |      3 ms |     32 ms |
-| 'dynamic' get                       |      1 ms |     31 ms |
-| Reflection set                      |      4 ms |    389 ms |
-| Reflection get                      |      2 ms |    268 ms |
-| Fasterflect set                     |      2 ms |    193 ms |
-| Fasterflect get                     |      2 ms |    195 ms |
-| Fasterflect cached set              |      0 ms |     14 ms |
-| Fasterflect cached get              |      0 ms |     12 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| Direct set                          |      3 ms |
+| Direct get                          |      3 ms |
+| 'dynamic' set                       |     36 ms |
+| 'dynamic' get                       |     33 ms |
+| Reflection set                      |    385 ms |
+| Reflection get                      |    271 ms |
+| Fasterflect set                     |    197 ms |
+| Fasterflect get                     |    196 ms |
+| Fasterflect cached set              |     14 ms |
+| Fasterflect cached get              |     13 ms |
 
 
 ### Static Property Access
@@ -85,16 +85,16 @@
 | Init getter                         |      0 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| Direct set                          |      0 ms |      2 ms |
-| Direct get                          |      0 ms |      3 ms |
-| Reflection set                      |      3 ms |    373 ms |
-| Reflection get                      |      2 ms |    246 ms |
-| Fasterflect set                     |      2 ms |    193 ms |
-| Fasterflect get                     |      2 ms |    194 ms |
-| Fasterflect cached set              |      0 ms |     13 ms |
-| Fasterflect cached get              |      0 ms |     10 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| Direct set                          |      3 ms |
+| Direct get                          |      3 ms |
+| Reflection set                      |    373 ms |
+| Reflection get                      |    260 ms |
+| Fasterflect set                     |    201 ms |
+| Fasterflect get                     |    200 ms |
+| Fasterflect cached set              |     12 ms |
+| Fasterflect cached get              |     11 ms |
 
 
 ### Method Invocation
@@ -106,18 +106,18 @@
 | Init arg invoker                    |      0 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| Direct invoke                       |      0 ms |      3 ms |
-| Direct invoke (arg)                 |      0 ms |      3 ms |
-| 'dynamic' invoke                    |      2 ms |     25 ms |
-| 'dynamic' invoke (arg)              |      2 ms |     29 ms |
-| Reflection invoke                   |      2 ms |    212 ms |
-| Reflection invoke (arg)             |      3 ms |    352 ms |
-| Fasterflect invoke                  |      2 ms |    198 ms |
-| Fasterflect invoke (arg)            |      2 ms |    232 ms |
-| Fasterflect cached invoke           |      0 ms |      8 ms |
-| Fasterflect cached invoke (arg)     |      0 ms |      9 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| Direct invoke                       |      3 ms |
+| Direct invoke (arg)                 |      3 ms |
+| 'dynamic' invoke                    |     27 ms |
+| 'dynamic' invoke (arg)              |     31 ms |
+| Reflection invoke                   |    211 ms |
+| Reflection invoke (arg)             |    366 ms |
+| Fasterflect invoke                  |    199 ms |
+| Fasterflect invoke (arg)            |    238 ms |
+| Fasterflect cached invoke           |      7 ms |
+| Fasterflect cached invoke (arg)     |     10 ms |
 
 
 ### Static Method Invocation
@@ -129,16 +129,16 @@
 | Init arg invoker                    |      0 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| Direct invoke                       |      0 ms |      2 ms |
-| Direct invoke (arg)                 |      0 ms |      2 ms |
-| Reflection invoke                   |      1 ms |    193 ms |
-| Reflection invoke (arg)             |      3 ms |    329 ms |
-| Fasterflect invoke                  |      2 ms |    196 ms |
-| Fasterflect invoke (arg)            |      2 ms |    233 ms |
-| Fasterflect cached invoke           |      0 ms |      6 ms |
-| Fasterflect cached invoke (arg)     |      0 ms |      8 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| Direct invoke                       |      3 ms |
+| Direct invoke (arg)                 |      2 ms |
+| Reflection invoke                   |    191 ms |
+| Reflection invoke (arg)             |    338 ms |
+| Fasterflect invoke                  |    198 ms |
+| Fasterflect invoke (arg)            |    240 ms |
+| Fasterflect cached invoke           |      7 ms |
+| Fasterflect cached invoke (arg)     |      7 ms |
 
 
 ### Indexer Access
@@ -150,18 +150,18 @@
 | Init getter                         |      0 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| Direct set                          |      0 ms |      2 ms |
-| Direct get                          |      0 ms |      3 ms |
-| 'dynamic' set                       |      3 ms |     29 ms |
-| 'dynamic' get                       |      2 ms |     29 ms |
-| Reflection set                      |      6 ms |    580 ms |
-| Reflection get                      |      5 ms |    492 ms |
-| Fasterflect set                     |      3 ms |    344 ms |
-| Fasterflect get                     |      3 ms |    293 ms |
-| Fasterflect cached set              |      0 ms |     41 ms |
-| Fasterflect cached get              |      0 ms |     39 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| Direct set                          |      3 ms |
+| Direct get                          |      3 ms |
+| 'dynamic' set                       |     33 ms |
+| 'dynamic' get                       |     32 ms |
+| Reflection set                      |    603 ms |
+| Reflection get                      |    491 ms |
+| Fasterflect set                     |    346 ms |
+| Fasterflect get                     |    297 ms |
+| Fasterflect cached set              |     44 ms |
+| Fasterflect cached get              |     44 ms |
 
 
 ### Array Element Access
@@ -171,16 +171,16 @@
 | Init getter                         |      0 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| Direct set                          |      0 ms |      3 ms |
-| Direct get                          |      0 ms |      3 ms |
-| Reflection set                      |      0 ms |     32 ms |
-| Reflection get                      |      0 ms |     30 ms |
-| Fasterflect set                     |      0 ms |     34 ms |
-| Fasterflect get                     |      0 ms |     33 ms |
-| Fasterflect cached set              |      0 ms |     13 ms |
-| Fasterflect cached get              |      0 ms |     10 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| Direct set                          |      3 ms |
+| Direct get                          |      3 ms |
+| Reflection set                      |     33 ms |
+| Reflection get                      |     32 ms |
+| Fasterflect set                     |     35 ms |
+| Fasterflect get                     |     34 ms |
+| Fasterflect cached set              |     14 ms |
+| Fasterflect cached get              |     12 ms |
 
 
 ### Access Methods Enabled via .NET Reflection Metadata
@@ -197,15 +197,15 @@
 | Init static arg info                |      0 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| --- Static Method                   |      0 ms |      3 ms |
-| Direct static invoke                |      0 ms |      2 ms |
-| Direct static invoke (arg)          |      0 ms |      2 ms |
-| Reflection static invoke            |      2 ms |    194 ms |
-| Reflection static invoke (arg)      |      3 ms |    335 ms |
-| Fasterflect static invoke           |      2 ms |    199 ms |
-| Fasterflect static invoke (arg)     |      3 ms |    304 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| --- Static Method                   |      3 ms |
+| Direct static invoke                |      3 ms |
+| Direct static invoke (arg)          |      2 ms |
+| Reflection static invoke            |    192 ms |
+| Reflection static invoke (arg)      |    340 ms |
+| Fasterflect static invoke           |    204 ms |
+| Fasterflect static invoke (arg)     |    316 ms |
 
 
 ### Metadata Lookup
@@ -214,40 +214,42 @@
 | Init Flags                          |      0 ms |
 
 
-| Tests                               | 20000 iterations | 2000000 iterations |
-| --- | --- | --- |
-| --- Fields                          |      0 ms |      3 ms |
-| Reflection GetField                 |      0 ms |     75 ms |
-| Fasterflect Field                   |      1 ms |     91 ms |
-| Reflection GetFields                |      2 ms |    167 ms |
-| Fasterflect Fields                  |      2 ms |    191 ms |
-| Fasterflect Fields+1                |      5 ms |    317 ms |
-| Fasterflect Fields+5                |      4 ms |    409 ms |
-| --- Properties                      |      0 ms |      2 ms |
-| Reflection GetProperty              |      1 ms |     93 ms |
-| Fasterflect Property                |      1 ms |    105 ms |
-| Reflection GetProperties            |      3 ms |    165 ms |
-| Fasterflect Properties              |      2 ms |    171 ms |
-| Fasterflect Properties+1            |      3 ms |    306 ms |
-| Fasterflect Properties+5            |      4 ms |    393 ms |
-| --- Members                         |      0 ms |      3 ms |
-| Reflection GetMember                |      8 ms |    799 ms |
-| Fasterflect Member                  |      9 ms |    816 ms |
-| Reflection GetMembers               |     13 ms |   1367 ms |
-| Fasterflect Members                 |     15 ms |   1510 ms |
-| Fasterflect Members+1               |     24 ms |   2437 ms |
-| Fasterflect Members+5               |     28 ms |   3009 ms |
-| --- Methods                         |      0 ms |      3 ms |
-| Reflection GetMethod                |      4 ms |    437 ms |
-| Fasterflect Method                  |      5 ms |    467 ms |
-| Reflection GetMethods               |      6 ms |    607 ms |
-| Fasterflect Methods                 |      6 ms |    495 ms |
-| Fasterflect Methods+1               |     16 ms |   1308 ms |
-| Fasterflect Methods+2               |     12 ms |   1209 ms |
-| Fasterflect Methods+1+1             |     10 ms |   1065 ms |
-| Fasterflect Members M               |      7 ms |    701 ms |
-| --- Constructors                    |      0 ms |      2 ms |
-| Reflection GetConstructor           |      1 ms |    105 ms |
-| Fasterflect Constructor             |      1 ms |    103 ms |
-| Reflection GetConstructors          |      1 ms |    135 ms |
-| Fasterflect Constructors            |      1 ms |    134 ms |
+| Tests                               | 2000000 iterations |
+| --- | --- |
+| --- Fields                          |      3 ms |
+| Reflection GetField                 |     76 ms |
+| Fasterflect Field                   |     95 ms |
+| Reflection GetFields                |    174 ms |
+| Fasterflect Fields                  |    188 ms |
+| Fasterflect Fields+1                |    315 ms |
+| Fasterflect Fields+5                |    398 ms |
+| --- Properties                      |      3 ms |
+| Reflection GetProperty              |     97 ms |
+| Fasterflect Property                |    105 ms |
+| Reflection GetProperties            |    165 ms |
+| Fasterflect Properties              |    180 ms |
+| Fasterflect Properties+1            |    312 ms |
+| Fasterflect Properties+5            |    407 ms |
+| --- Members                         |      3 ms |
+| Reflection GetMember                |    792 ms |
+| Fasterflect Member                  |    830 ms |
+| Reflection GetMembers               |   1305 ms |
+| Fasterflect Members                 |   1485 ms |
+| Fasterflect Members+1               |   2390 ms |
+| Fasterflect Members+5               |   2934 ms |
+| --- Methods                         |      3 ms |
+| Reflection GetMethod                |    428 ms |
+| Fasterflect Method                  |    455 ms |
+| Reflection GetMethods               |    591 ms |
+| Fasterflect Methods                 |    470 ms |
+| Fasterflect Methods+1               |   1298 ms |
+| Fasterflect Methods+2               |   1189 ms |
+| Fasterflect Methods+1+1             |   1079 ms |
+| Fasterflect Members M               |    677 ms |
+| --- Constructors                    |      2 ms |
+| Reflection GetConstructor           |    100 ms |
+| Fasterflect Constructor             |    101 ms |
+| Reflection GetConstructors          |    144 ms |
+| Fasterflect Constructors            |    137 ms |
+
+
