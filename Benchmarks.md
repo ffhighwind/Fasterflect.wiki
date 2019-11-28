@@ -1,3 +1,5 @@
+Times are recorded in miliseconds using 2 million iterations.
+
 ### Object Construction
 | Initialization                      | 1 iterations |
 | --- | --- |
